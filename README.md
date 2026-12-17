@@ -98,13 +98,8 @@
       <sub>Dec 2026</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS"><br>
-      <b>Cloud Practitioner Essentials</b><br>
-      <sub>Course · May 2026</sub>
-    </td>
-    <td align="center" width="25%">
       <img src="https://img.shields.io/badge/AWS-30363D?style=for-the-badge" alt="AWS"><br>
-      <b>Solutions Architect Associate</b><br>
+      <b>AWS Certified Cloud Practitioner</b><br>
       <sub>In progress</sub>
     </td>
   </tr>
