@@ -13,7 +13,6 @@
 <p align="center">
   <a href="https://alexchamoun.netlify.app/"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/alexandre-chamoun-474243295/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://alexchamoun.netlify.app/resume.pdf"><img src="https://img.shields.io/badge/RESUME-E34F26?style=for-the-badge" alt="Resume"></a>
   <a href="mailto:alexandrechamoun@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
  
