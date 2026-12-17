@@ -6,7 +6,7 @@
  
 <p align="center">
   🎓 Software Engineering Co-op @ Concordia University<br>
-  🛡️ prev. Cybersecurity Intern @ Air Canada · 🚀 Founder @ Tally<br>
+  🛡️ prev. Cybersecurity Intern @ Air Canada · prev. SWE Intern @ Torchia Communications<br>
   📍 Montréal · 💼 Looking for a Summer 2027 internship in software, security or cloud
 </p>
  
