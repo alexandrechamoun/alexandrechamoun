@@ -23,20 +23,20 @@
 <table>
 <tr><td>
  
-### [Tally](https://tallycanada.ca) &nbsp; <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/private-30363D?style=flat-square&logo=github&logoColor=white" alt="Private"> &nbsp; *founder*
- 
-**Time tracking and invoicing for firms that bill by the hour.** A multi-tenant SaaS in daily production with 25+ users. Row-Level Security isolates each company's data in the database, Stripe handles per-seat billing, and encrypted backups run every night.
- 
-<sub>React · TypeScript · PostgreSQL · Supabase · Stripe · GitHub Actions</sub>
- 
-</td></tr>
-<tr><td>
- 
 ### AI Vulnerability Finder &nbsp; <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/private-30363D?style=flat-square&logo=github&logoColor=white" alt="Private"> &nbsp; *Air Canada internship*
  
 **An AI agent that matches operational technology assets to known CVEs.** It chooses which source to query, ranks findings by severity, asset criticality and exposure, and flags weak evidence for human review instead of guessing. Built with a fellow intern and rolled out across 700+ assets.
  
 <sub>Claude API · Tool calling · Nozomi Networks · Orca Security · NVD</sub>
+ 
+</td></tr>
+<tr><td>
+
+### [Tally](https://tallycanada.ca) &nbsp; <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/private-30363D?style=flat-square&logo=github&logoColor=white" alt="Private"> &nbsp; *founder*
+ 
+**Time tracking and invoicing for firms that bill by the hour.** A multi-tenant SaaS in daily production with 25+ users. Row-Level Security isolates each company's data in the database, Stripe handles per-seat billing, and encrypted backups run every night.
+ 
+<sub>React · TypeScript · PostgreSQL · Supabase · Stripe · GitHub Actions</sub>
  
 </td></tr>
 <tr><td>
