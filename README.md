@@ -48,15 +48,6 @@
 <sub>React · Supabase · OpenAI API · Stripe</sub>
  
 </td></tr>
-<tr><td>
- 
-### [Credit Card Fraud Detection](https://github.com/alexandrechamoun/fraud-detection) &nbsp; <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
- 
-**Finding the 0.17% of card transactions that are fraud.** Trained on 284,807 real transactions, with SMOTE applied only to the training set, and judged on precision and recall because accuracy is misleading on data this imbalanced.
- 
-<sub>scikit-learn · imbalanced-learn · pandas · Jupyter</sub>
- 
-</td></tr>
 </table>
  
 ---
